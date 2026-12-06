@@ -1,17 +1,60 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>YouTube</title>
-
     <meta name="theme-color" content="#ff0000">
-
     <link rel="manifest" href="./manifest.json">
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: #0f0f0f;
+            color: white;
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        .logo {
+            width: 90px;
+            margin-bottom: 20px;
+        }
+
+        h1 { font-size: 26px; }
+
+        a {
+            display: inline-block;
+            background: #ff0000;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 20px;
+        }
+    </style>
 </head>
 <body>
-    <script>
-        window.location.replace("https://www.youtube.com/");
-    </script>
+    <div class="container">
+        <img class="logo" src="./yt_192x192.png" alt="YouTube">
+        <h1>YouTube</h1>
+        <p>Watch your favorite videos.</p>
+
+        <a href="https://www.youtube.com/">
+            Open YouTube
+        </a>
+    </div>
 </body>
 </html>
